@@ -46,7 +46,7 @@ A desktop-based management system built with **Python, Tkinter, and SQLite**.
 ---
 ### 🟡 Pac-Man Game
 
-A classic Pac-Man style game built as a practice project.
+A GUI Pac-Man game built with *Java Swing*, featuring ghost enemies, score tracking, and win/lose states.
 
 🔗 [View Project](https://github.com/ahmad4545tahir/Pack_Man-Game)
 
