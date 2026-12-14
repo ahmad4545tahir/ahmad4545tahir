@@ -44,6 +44,13 @@ A desktop-based management system built with **Python, Tkinter, and SQLite**.
 🔗 [View Project](https://github.com/ahmad4545tahir/Biryani-Master-Management-System)
 
 ---
+### 🟡 Pac-Man Game
+
+A classic Pac-Man style game built as a practice project.
+
+🔗 [View Project](https://github.com/ahmad4545tahir/Pack_Man-Game)
+
+---
 
 ### 🔐 Cyber Security Projects
 
